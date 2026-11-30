@@ -14,7 +14,7 @@ Job seekers apply to many companies and lose track of application stages, interv
 
 JobPilot AI is a simple, organized workspace. You save each application with its stage, dates and job description. For any application you can paste your resume and run an AI analysis that returns a match score, the skills the job needs, the skills you already have, your gaps, and practical tips.
 
-![Analysis result](screenshots/analysis.png)
+![Analysis result](screenshots/image.png)
 
 ---
 
